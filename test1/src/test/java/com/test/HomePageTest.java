@@ -23,6 +23,7 @@ public class HomePageTest extends BaseTest {
 		loginPage.enterPassword("secret_sauce");
 	    loginPage.clickLogin();
 		homePage.selectSortButton();
+		homePage.addItemToCart();
 		Thread.sleep(5000);
 		
 	}

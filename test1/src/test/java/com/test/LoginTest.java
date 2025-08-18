@@ -5,16 +5,11 @@ import org.openqa.selenium.Alert;
 import org.openqa.selenium.By;
 
 import org.openqa.selenium.WebDriver;
-
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
-
 import static org.testng.Assert.assertEquals;
-
 import java.time.Duration;
 import java.util.List;
-
-// org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.interactions.Action;
 import org.openqa.selenium.interactions.Actions;
@@ -27,7 +22,6 @@ import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Parameters;
 import org.testng.annotations.Test;
-
 import com.beust.jcommander.Parameter;
 
 import pages.HomePage;
@@ -35,25 +29,23 @@ import pages.LoginPage;
 
 import org.testng.annotations.Test;
 
-public class LoginTest extends BaseTest{
-	
+public class LoginTest extends BaseTest {
 
-	
 	@Test(description = "Verify standard user")
 	public void testStandardUserLogin() throws Exception {
 		// Create an instance of the page class
-		
+
 		try {
 			// Perform actions using page methods
 			loginPage.enterUsername("standard_user");
 			loginPage.enterPassword("secret_sauce");
 			loginPage.clickLogin();
 			homePage.verifyHomePage("Products");
-		} catch(Exception e) {
-			
+		} catch (Exception e) {
+
 		}
 	}
-	
+
 	@Test(description = "Verify Problem user")
 	public void testLoginProblemUser() throws Exception {
 		// Create an instance of the page class
@@ -65,8 +57,8 @@ public class LoginTest extends BaseTest{
 			loginPage.enterPassword("secret_sauce");
 			loginPage.clickLogin();
 			homePage.verifyHomePage("Products");
-		} catch(Exception e) {
-			
+		} catch (Exception e) {
+
 		}
 	}
 

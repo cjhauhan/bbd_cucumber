@@ -2,48 +2,48 @@
 <testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-08-18T15:43:28 IST" name="Suite" finished-at="2025-08-18T15:44:12 IST" duration-ms="43816">
+  <suite started-at="2025-08-18T16:55:03 IST" name="Suite" finished-at="2025-08-18T16:56:02 IST" duration-ms="58470">
     <groups>
     </groups>
-    <test started-at="2025-08-18T15:43:28 IST" name="TestLogin" finished-at="2025-08-18T15:43:54 IST" duration-ms="25649">
+    <test started-at="2025-08-18T16:55:03 IST" name="TestLogin" finished-at="2025-08-18T16:55:30 IST" duration-ms="26732">
       <class name="com.test.LoginTest">
-        <test-method is-config="true" signature="setUpEnv()[pri:0, instance:com.test.LoginTest@48f2bd5b]" started-at="2025-08-18T15:43:28 IST" name="setUpEnv" finished-at="2025-08-18T15:43:31 IST" duration-ms="2382" status="PASS">
+        <test-method is-config="true" signature="setUpEnv()[pri:0, instance:com.test.LoginTest@48f2bd5b]" started-at="2025-08-18T16:55:03 IST" name="setUpEnv" finished-at="2025-08-18T16:55:06 IST" duration-ms="2734" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpEnv -->
-        <test-method signature="testLoginProblemUser()[pri:0, instance:com.test.LoginTest@48f2bd5b]" started-at="2025-08-18T15:43:31 IST" name="testLoginProblemUser" description="Verify Problem user" finished-at="2025-08-18T15:43:41 IST" duration-ms="10470" status="PASS">
+        <test-method signature="testLoginProblemUser()[pri:0, instance:com.test.LoginTest@48f2bd5b]" started-at="2025-08-18T16:55:06 IST" name="testLoginProblemUser" description="Verify Problem user" finished-at="2025-08-18T16:55:17 IST" duration-ms="10700" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testLoginProblemUser -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.LoginTest@48f2bd5b]" started-at="2025-08-18T15:43:41 IST" name="tearDown" finished-at="2025-08-18T15:43:41 IST" duration-ms="194" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.LoginTest@48f2bd5b]" started-at="2025-08-18T16:55:17 IST" name="tearDown" finished-at="2025-08-18T16:55:17 IST" duration-ms="166" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUpEnv()[pri:0, instance:com.test.LoginTest@48f2bd5b]" started-at="2025-08-18T15:43:41 IST" name="setUpEnv" finished-at="2025-08-18T15:43:43 IST" duration-ms="1357" status="PASS">
+        <test-method is-config="true" signature="setUpEnv()[pri:0, instance:com.test.LoginTest@48f2bd5b]" started-at="2025-08-18T16:55:17 IST" name="setUpEnv" finished-at="2025-08-18T16:55:19 IST" duration-ms="1502" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpEnv -->
-        <test-method signature="testStandardUserLogin()[pri:0, instance:com.test.LoginTest@48f2bd5b]" started-at="2025-08-18T15:43:43 IST" name="testStandardUserLogin" description="Verify standard user" finished-at="2025-08-18T15:43:54 IST" duration-ms="11045" status="PASS">
+        <test-method signature="testStandardUserLogin()[pri:0, instance:com.test.LoginTest@48f2bd5b]" started-at="2025-08-18T16:55:19 IST" name="testStandardUserLogin" description="Verify standard user" finished-at="2025-08-18T16:55:30 IST" duration-ms="11275" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testStandardUserLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.LoginTest@48f2bd5b]" started-at="2025-08-18T15:43:54 IST" name="tearDown" finished-at="2025-08-18T15:43:54 IST" duration-ms="138" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.LoginTest@48f2bd5b]" started-at="2025-08-18T16:55:30 IST" name="tearDown" finished-at="2025-08-18T16:55:30 IST" duration-ms="297" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.test.LoginTest -->
     </test> <!-- TestLogin -->
-    <test started-at="2025-08-18T15:43:54 IST" name="TestHome" finished-at="2025-08-18T15:44:12 IST" duration-ms="18105">
+    <test started-at="2025-08-18T16:55:30 IST" name="TestHome" finished-at="2025-08-18T16:56:02 IST" duration-ms="31600">
       <class name="com.test.HomePageTest">
-        <test-method is-config="true" signature="setUpEnv()[pri:0, instance:com.test.HomePageTest@6ad82709]" started-at="2025-08-18T15:43:54 IST" name="setUpEnv" finished-at="2025-08-18T15:43:55 IST" duration-ms="1330" status="PASS">
+        <test-method is-config="true" signature="setUpEnv()[pri:0, instance:com.test.HomePageTest@6ad82709]" started-at="2025-08-18T16:55:30 IST" name="setUpEnv" finished-at="2025-08-18T16:55:32 IST" duration-ms="1617" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpEnv -->
-        <test-method signature="testSortFunction()[pri:0, instance:com.test.HomePageTest@6ad82709]" started-at="2025-08-18T15:43:55 IST" name="testSortFunction" finished-at="2025-08-18T15:44:12 IST" duration-ms="16616" status="PASS">
+        <test-method signature="testSortFunction()[pri:0, instance:com.test.HomePageTest@6ad82709]" started-at="2025-08-18T16:55:32 IST" name="testSortFunction" finished-at="2025-08-18T16:56:02 IST" duration-ms="29773" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testSortFunction -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.HomePageTest@6ad82709]" started-at="2025-08-18T15:44:12 IST" name="tearDown" finished-at="2025-08-18T15:44:12 IST" duration-ms="155" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.HomePageTest@6ad82709]" started-at="2025-08-18T16:56:02 IST" name="tearDown" finished-at="2025-08-18T16:56:02 IST" duration-ms="200" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
