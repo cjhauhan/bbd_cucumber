@@ -1,17 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" name="Test(failed)">
-    <parameter name="password" value="secret_sauce"/>
-    <parameter name="browser" value="chrome"/>
-    <parameter name="user" value="problem_user"/>
-    <parameter name="url" value="https://www.saucedemo.com/v1/"/>
+  <test thread-count="5" name="TestHome(failed)">
     <classes>
-      <class name="com.test.LoginTest">
+      <class name="com.test.HomePageTest">
         <methods>
-          <include name="testLoggedOutUser" invocation-numbers="0"/>
+          <include name="testSortFunction"/>
+          <include name="tearDown"/>
+          <include name="setUpEnv"/>
         </methods>
-      </class> <!-- com.test.LoginTest -->
+      </class> <!-- com.test.HomePageTest -->
     </classes>
-  </test> <!-- Test(failed) -->
+  </test> <!-- TestHome(failed) -->
 </suite> <!-- Failed suite [Suite] -->
