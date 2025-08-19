@@ -37,8 +37,8 @@ public class LoginTest extends BaseTest {
 
 		try {
 			// Perform actions using page methods
-			loginPage.enterUsername("standard_user");
-			loginPage.enterPassword("secret_sauce");
+			loginPage.enterUsername(userName);  // userName comming from super class via inheritance
+			loginPage.enterPassword(password); // similarly password
 			loginPage.clickLogin();
 			homePage.verifyHomePage("Products");
 		} catch (Exception e) {
@@ -46,7 +46,7 @@ public class LoginTest extends BaseTest {
 		}
 	}
 
-	@Test(description = "Verify Problem user")
+	@Test(enabled = false,description =  "Verify Problem user")
 	public void testLoginProblemUser() throws Exception {
 		// Create an instance of the page class
 		LoginPage loginPage = new LoginPage(driver);

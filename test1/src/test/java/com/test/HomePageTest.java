@@ -19,8 +19,8 @@ public class HomePageTest extends BaseTest {
 	public void testSortFunction() throws Exception {
 		
 		
-		loginPage.enterUsername("standard_user");
-		loginPage.enterPassword("secret_sauce");
+		loginPage.enterUsername(userName);
+		loginPage.enterPassword(password);
 	    loginPage.clickLogin();
 		homePage.selectSortButton();
 		homePage.addItemToCart();
