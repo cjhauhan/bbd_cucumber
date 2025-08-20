@@ -92,7 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">3 methods,   3 passed</span>
+                    <span class="method-stats">1 method,   1 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,17 +103,7 @@
                     <div class="method-list-content passed suite-Suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="com.test.LoginTest" class="method navigator-link" hash-for-method="testStandardUserLogin(standard_user, secret_sauce)">testStandardUserLogin(standard_user, secret_sauce)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="com.test.LoginTest" class="method navigator-link" hash-for-method="testStandardUserLogin(performance_glitch_user, secret_sauce)">testStandardUserLogin(performance_glitch_user, secret_sauce)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="com.test.LoginTest" class="method navigator-link" hash-for-method="testStandardUserLogin(problem_user, secret_sauce)">testStandardUserLogin(problem_user, secret_sauce)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Suite" title="com.test.LoginTest" class="method navigator-link" hash-for-method="testSigninFunction">testSigninFunction</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Suite -->
@@ -136,26 +126,9 @@
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="testStandardUserLogin(standard_user, secret_sauce)">
-                  </a> <!-- testStandardUserLogin(standard_user, secret_sauce) -->
-                  <span class="method-name">testStandardUserLogin</span>
-                  <span class="parameters">(standard_user,secret_sauce)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testStandardUserLogin(performance_glitch_user, secret_sauce)">
-                  </a> <!-- testStandardUserLogin(performance_glitch_user, secret_sauce) -->
-                  <span class="method-name">testStandardUserLogin</span>
-                  <span class="parameters">(performance_glitch_user,secret_sauce)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testStandardUserLogin(problem_user, secret_sauce)">
-                  </a> <!-- testStandardUserLogin(problem_user, secret_sauce) -->
-                  <span class="method-name">testStandardUserLogin</span>
-                  <span class="parameters">(problem_user,secret_sauce)</span>
+                  <a name="testSigninFunction">
+                  </a> <!-- testSigninFunction -->
+                  <span class="method-name">testSigninFunction</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -224,24 +197,16 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(3);
+data.addRows(1);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'testStandardUserLogin')
+data.setCell(0, 1, 'testSigninFunction')
 data.setCell(0, 2, 'com.test.LoginTest')
-data.setCell(0, 3, 15738);
-data.setCell(1, 0, 1)
-data.setCell(1, 1, 'testStandardUserLogin')
-data.setCell(1, 2, 'com.test.LoginTest')
-data.setCell(1, 3, 11538);
-data.setCell(2, 0, 2)
-data.setCell(2, 1, 'testStandardUserLogin')
-data.setCell(2, 2, 'com.test.LoginTest')
-data.setCell(2, 3, 10531);
+data.setCell(0, 3, 10839);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 37 seconds</span>
+              <span class="suite-total-time">Total running time: 10 seconds</span>
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -256,20 +221,22 @@ return data;
         </div> <!-- panel -->
         <div panel-name="ignored-methods-Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">2 ignored methods</span>
+            <span class="header-content">3 ignored methods</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
-            <div class="ignored-class-div">
-              <span class="ignored-class-name">com.test.LoginTest</span>
-              <div class="ignored-methods-div">
-                <span class="ignored-method-name">testLoginProblemUser</span>
-                <br/>
-              </div> <!-- ignored-methods-div -->
-            </div> <!-- ignored-class-div -->
             <div class="ignored-class-div">
               <span class="ignored-class-name">com.test.HomePageTest</span>
               <div class="ignored-methods-div">
                 <span class="ignored-method-name">testSortFunction</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.test.LoginTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">testStandardUserLogin</span>
+                <br/>
+                <span class="ignored-method-name">testLoginProblemUser</span>
                 <br/>
               </div> <!-- ignored-methods-div -->
             </div> <!-- ignored-class-div -->
@@ -287,36 +254,12 @@ return data;
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">testStandardUserLogin(standard_user, secret_sauce)</span>
-                <span class="method-start">2003 ms</span>
+                <span class="method-name">testSigninFunction</span>
+                <span class="method-start">4199 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">13554 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="configuration-method before">
-                <span class="method-name">setUpEnv</span>
-                <span class="method-start">13741 ms</span>
-              </div> <!-- configuration-method before -->
-              <div class="test-method">
-                <span class="method-name">testStandardUserLogin(problem_user, secret_sauce)</span>
-                <span class="method-start">15308 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">tearDown</span>
-                <span class="method-start">25842 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="configuration-method before">
-                <span class="method-name">setUpEnv</span>
-                <span class="method-start">26013 ms</span>
-              </div> <!-- configuration-method before -->
-              <div class="test-method">
-                <span class="method-name">testStandardUserLogin(performance_glitch_user, secret_sauce)</span>
-                <span class="method-start">27488 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">tearDown</span>
-                <span class="method-start">43229 ms</span>
+                <span class="method-start">15042 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

@@ -7,14 +7,18 @@ import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.DataProvider;
 
 import java.sql.*;
+import java.time.Duration;
 
 import pages.HomePage;
 import pages.LoginPage;
+import pages.SignInPage;
 
 public class BaseTest {
 	WebDriver driver;
 	LoginPage loginPage;
 	HomePage homePage;
+	SignInPage signinPage;
+	
 	Connection connection;
 	String userName;
 	String password;
@@ -47,10 +51,13 @@ public class BaseTest {
 		
 		
 		driver = new ChromeDriver();
-		driver.get("https://www.saucedemo.com/v1/index.html");
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
+		driver.get("https://bstackdemo.com/");
 		driver.manage().window().maximize();
 		loginPage = new LoginPage(driver);
 		homePage = new HomePage(driver);
+		signinPage=new SignInPage(driver);
+		
 		
 
 	}
@@ -61,6 +68,14 @@ public class BaseTest {
 	public void tearDown() {
 		driver.quit();
 	}
+	
+	 @DataProvider(name = "testData1")
+	    public Object[][] provideTestData1() {
+	        return new Object[][] {
+	        	{ "problem_user", "secret_sauce" }
+	           
+	        };
+	    }
 	
     @DataProvider(name = "testData")
     public Object[][] provideTestData() {

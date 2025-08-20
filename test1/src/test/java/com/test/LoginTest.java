@@ -8,6 +8,8 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import static org.testng.Assert.assertEquals;
+import static org.testng.Assert.assertFalse;
+
 import java.time.Duration;
 import java.util.List;
 import org.openqa.selenium.edge.EdgeDriver;
@@ -31,16 +33,28 @@ import org.testng.annotations.Test;
 
 public class LoginTest extends BaseTest {
 
-	@Test(dataProvider = "testData")
+	@Test
+	public void testSigninFunction() throws InterruptedException {
+		loginPage.selectSignInButton();
+		signinPage.provideUserName("anna");
+		signinPage.providePassword("tintin");
+		signinPage.clickLoginButton();
+		Thread.sleep(10000);
+	}
+	
+	@Test(enabled =false)
 	public void testStandardUserLogin(String username, String password) throws Exception {
 		// Create an instance of the page class
 
 		try {
+			
+			loginPage.selectSignInButton();
+			Thread.sleep(10000);
 			// Perform actions using page methods
-			loginPage.enterUsername(username);  // userName comming from super class via inheritance
-			loginPage.enterPassword(password); // similarly password
-			loginPage.clickLogin();
-			homePage.verifyHomePage("Products");
+//			loginPage.enterUsername(username);  // userName comming from super class via inheritance
+//			loginPage.enterPassword(password); // similarly password
+//			loginPage.clickLogin();
+//			homePage.verifyHomePage("Products");
 		} catch (Exception e) {
 
 		}
@@ -53,10 +67,10 @@ public class LoginTest extends BaseTest {
 		HomePage homePage = new HomePage(driver);
 		try {
 			// Perform actions using page methods
-			loginPage.enterUsername("problem_user");
-			loginPage.enterPassword("secret_sauce");
-			loginPage.clickLogin();
-			homePage.verifyHomePage("Products");
+//			loginPage.enterUsername("problem_user");
+//			loginPage.enterPassword("secret_sauce");
+//			loginPage.clickLogin();
+//			homePage.verifyHomePage("Products");
 		} catch (Exception e) {
 
 		}
