@@ -1,28 +1,51 @@
 package steps;
 
+import java.time.Duration;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
+import pages.HomePage;
+import pages.LoginPage;
+import pages.SignInPage;
 
 public class LoginTest {
+	
+	WebDriver driver;
+	LoginPage loginPage;
+	HomePage homePage;
+	SignInPage signinPage;
+	
+	
 	@Given("user is on home page")
 	public void user_is_on_home_page() {
-	    System.out.println("user is on home page");
+		driver = new ChromeDriver();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
+		driver.get("https://bstackdemo.com/");
+		driver.manage().window().maximize();
+		loginPage = new LoginPage(driver);
+		homePage = new HomePage(driver);
+		signinPage=new SignInPage(driver);
+	   
 	}
 
 	@When("user provides valid credentials")
 	public void user_provides_valid_credentials() {
-	    System.out.println("user provides password and user name");
+		loginPage.selectSignInButton();
+		signinPage.provideUserName();
+		signinPage.providePassword();
+		
 	}
 
 	@When("user select login button")
-	public void user_select_login_button() {
-	    System.out.println("user clicked login button");
+	public void user_select_login_button() throws Exception {
+		signinPage.clickLoginButton();
+		Thread.sleep(10000);
 	}
 
-	@Then("user is able to login")
-	public void user_is_able_to_login() {
-	    System.out.println("user is able to login successfully");
-	}
+	
 
 }

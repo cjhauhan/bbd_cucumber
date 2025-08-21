@@ -4,5 +4,5 @@ Scenario: Test valid login
 Given user is on home page
 When user provides valid credentials
 When user select login button
-Then user is able to login
+
 
