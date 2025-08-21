@@ -5,6 +5,8 @@ import java.time.Duration;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 
+import io.cucumber.java.After;
+import io.cucumber.java.Before;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
@@ -19,6 +21,16 @@ public class LoginTest {
 	HomePage homePage;
 	SignInPage signinPage;
 	
+	@After
+	public void tearDown() {
+		driver.quit();
+	}
+	
+	@Before
+	public void setUp() {
+		driver = new ChromeDriver();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
+	}
 	
 	@Given("user is on home page")
 	public void user_is_on_home_page() {
