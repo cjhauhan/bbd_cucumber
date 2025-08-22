@@ -34,7 +34,7 @@ public class LoginTest {
 	
 	@Given("user is on home page")
 	public void user_is_on_home_page() {
-		driver = new ChromeDriver();
+		
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
 		driver.get("https://bstackdemo.com/");
 		driver.manage().window().maximize();
